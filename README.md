@@ -11,4 +11,4 @@ python -m unittest -v
 
 Supply a CSV with headers and numeric signal columns. Timestamp columns, missing values and nonnumeric entries are ignored. The included data is synthetic.
 
-This tool reads offline logs only. It does not communicate with a vehicle, diagnose faults, alter controls, or certify a vehicle as safe. Developed as an AI-assisted portfolio starter.
+This tool reads offline logs only. It does not communicate with a vehicle, diagnose faults, alter controls, or certify a vehicle as safe.
